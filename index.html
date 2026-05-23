@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Escape Detroit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Escape Detroit</h1>
+        <p class="subtitle">Survive the city and reach Canada.</p>
+
+        <div class="stats">
+            <p>Health: <span id="health">100</span></p>
+            <p>Food: <span id="food">50</span></p>
+            <p>Fuel: <span id="fuel">50</span></p>
+            <p>Money: $<span id="money">25</span></p>
+            <p>Morale: <span id="morale">75</span></p>
+            <p>Distance to Canada: <span id="distance">100</span> miles</p>
+        </div>
+
+        <div class="story-box">
+            <p id="story">You are in Detroit. Supplies are low, the roads are dangerous, and Canada is your best chance.</p>
+        </div>
+
+        <div class="buttons">
+            <button onclick="travel()">Drive Toward Canada</button>
+            <button onclick="scavenge()">Scavenge for Supplies</button>
+            <button onclick="rest()">Rest</button>
+            <button onclick="trade()">Trade with Survivors</button>
+            <button onclick="restartGame()" class="restart-btn">Restart Game</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
